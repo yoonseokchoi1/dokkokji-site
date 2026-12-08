@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://dokkokji.com/</loc><lastmod>2026-10-28</lastmod></url>
-<url><loc>https://dokkokji.com/es</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://dokkokji.com/family-dining</loc><lastmod>2026-10-28</lastmod></url>
+<url><loc>https://dokkokji.com/</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/es</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/family-dining</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://dokkokji.com/es/family-dining</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://dokkokji.com/fr</loc><lastmod>2026-10-27</lastmod></url>
+<url><loc>https://dokkokji.com/fr</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://dokkokji.com/fr/family-dining</loc><lastmod>2026-10-27</lastmod></url>
-<url><loc>https://dokkokji.com/group-dining</loc><lastmod>2026-11-01</lastmod></url>
+<url><loc>https://dokkokji.com/group-dining</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/weeknight-dinner</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/en</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/ja</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/zh-tw</loc><lastmod>2026-12-08</lastmod></url>
+<!-- NEWS BEGIN -->
+<url><loc>https://dokkokji.com/news</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://dokkokji.com/news-winter-dinner</loc><lastmod>2026-12-05</lastmod></url>
+<!-- NEWS END -->
 </urlset>

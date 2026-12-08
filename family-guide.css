@@ -8,3 +8,108 @@
 .membership-section{margin:40px 0;background:#f3ecdf;border:1px solid #b69268;padding:32px;border-radius:8px}.membership-steps{padding-left:24px}.membership-steps h3{font-size:18px}.membership-condition,.membership-language{font-size:14px;color:#645b50}.membership-actions{display:flex;gap:20px;flex-wrap:wrap;align-items:center}.membership-primary{display:inline-block;padding:12px 20px;background:#7c342b;color:#fff;text-decoration:none}.membership-intro{font-size:18px}@media(max-width:700px){.membership-section{padding:24px 18px}.membership-actions{align-items:stretch;flex-direction:column}.membership-primary{text-align:center}}
 
 .mapo-notice{margin:24px 0;padding:22px 24px;border-left:3px solid #79634a;background:#f5f0e8;color:#302b25}.mapo-notice h3{margin:0 0 10px;font-size:1.1rem}.mapo-notice p{margin:0 0 12px;line-height:1.8}.mapo-notice a{display:inline-block}
+
+.family-hero h1{
+  margin:0;
+  line-height:1.25;
+}
+.family-hero-intro{
+  margin:12px 0 0;
+}
+.family-hero-details{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin:20px 0 16px;
+}
+.family-hero-details div{
+  padding:10px 12px;
+  border-top:1px solid #d7d1c5;
+  background:#eee8dc;
+}
+.family-hero-details dt{
+  font-weight:700;
+}
+.family-hero-details dd{
+  margin:2px 0 0;
+  color:#564e43;
+  font-size:.875rem;
+  line-height:1.45;
+}
+.family-hero-reservations{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+.family-hero-reservations .button{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:8px;
+  font-size:.9375rem;
+  line-height:1.3;
+  text-align:center;
+}
+.family-hero-location{
+  margin:12px 0 0;
+  color:#564e43;
+  font-size:.875rem;
+}
+@media(max-width:700px){
+  .family-reservation-page header{
+    align-items:center;
+    gap:12px;
+    padding:10px 16px;
+  }
+  .family-reservation-page .brand{
+    font-size:24px;
+    line-height:1.1;
+    white-space:nowrap;
+  }
+  .family-reservation-page header nav{
+    gap:8px;
+    line-height:1.25;
+  }
+  .family-reservation-page .language-switch{
+    padding:2px 16px;
+  }
+  .family-reservation-page main{
+    padding-top:0;
+  }
+  .family-reservation-page .crumb{
+    display:none;
+  }
+  .family-hero{
+    padding:4px 0 32px;
+  }
+  .family-hero img{
+    order:0;
+  }
+  .family-hero-intro{
+    margin-top:8px;
+    line-height:1.45;
+  }
+  .family-hero-details{
+    gap:8px;
+    margin:14px 0 12px;
+  }
+  .family-hero-details div{
+    padding:7px 8px;
+  }
+  .family-reservation-page #analytics-choice{
+    bottom:max(8px,env(safe-area-inset-bottom));
+    padding:10px 12px;
+    line-height:1.45;
+  }
+  .family-reservation-page #analytics-choice p{
+    margin-bottom:8px;
+  }
+  .family-reservation-page #analytics-choice div{
+    gap:8px;
+  }
+  .family-reservation-page #analytics-choice button{
+    min-height:44px;
+    padding:6px 12px;
+  }
+}

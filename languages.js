@@ -156,7 +156,7 @@ KT송파타워 2층|KT Songpa Tower, 2F|KT松坡タワー2階|KT松坡大厦2层
 브레이크타임|Break time|休憩時間|午间休息
 매일 15:00–17:00|Daily 15:00–17:00|毎日15:00〜17:00|每天15:00–17:00
 라스트오더|Last order|ラストオーダー|最后点餐
-일–목 20:40 / 금·토 21:00|Sun–Thu 20:40 / Fri–Sat 21:00|日〜木20:40／金・土21:00|周日–周四20:40／周五、周六21:00
+일–목 20:20 / 금·토 21:00|Sun–Thu 20:20 / Fri–Sat 21:00|日〜木20:20／金・土21:00|周日–周四20:20／周五、周六21:00
 설날·추석 전날과 당일 휴무|Closed on Korean Lunar New Year's Day and Chuseok, and the day before each.|旧正月・秋夕の当日と前日は休業。|韩国农历新年及中秋节当天与前一天休息。
 공휴일 영업시간은 예약 시 확인해 주세요.|Please confirm holiday hours when booking.|祝日の営業時間は予約時にご確認ください。|节假日营业时间请在预约时确认。
 KT송파타워|KT Songpa Tower|KT松坡タワー|KT松坡大厦
@@ -186,7 +186,7 @@ KT송파타워|KT Songpa Tower|KT松坡タワー|KT松坡大厦
 도꼭지는 서울 송파구 잠실로 209, KT송파타워 2층에 있습니다. KT송파타워 주차장을 이용하시면 주차 2시간을 무료로 제공합니다.|Find us on the second floor of KT Songpa Tower, 209 Jamsil-ro, Songpa-gu, Seoul. Two hours of free parking are available in the KT Songpa Tower car park.|ソウル市松坡区蚕室路209、KTソンパタワー2階にございます。KTソンパタワー駐車場をご利用の際は、2時間無料です。|我们位于首尔市松坡区蚕室路209号KT松坡大厦2楼。使用KT松坡大厦停车场可享2小时免费停车。
 위치와 지도 보기|View location and map|アクセスと地図を見る|查看位置与地图
 영업시간과 브레이크타임은 언제인가요?|What are your hours and break time?|営業時間と休憩時間はいつですか？|营业时间和午休时间是什么时候？
-일요일부터 목요일은 11:00–21:20, 금요일과 토요일은 11:00–22:00에 운영합니다. 브레이크타임은 매일 15:00–17:00입니다. 라스트오더는 일–목 20:40, 금·토 21:00이며, 공휴일 영업시간은 예약 시 확인해 주세요.|We open 11:00–21:20 Sunday–Thursday and 11:00–22:00 Friday–Saturday, with a daily break from 15:00 to 17:00. Last orders are at 20:40 Sunday–Thursday and 21:00 Friday–Saturday. Please confirm holiday hours when booking.|日曜〜木曜は11:00〜21:20、金曜・土曜は11:00〜22:00です。休憩時間は毎日15:00〜17:00です。ラストオーダーは日曜〜木曜20:40、金曜・土曜21:00です。祝日の営業時間はご予約時にご確認ください。|周日至周四营业时间为11:00–21:20，周五、周六为11:00–22:00，每天15:00–17:00休息。最后点单时间为周日至周四20:40、周五周六21:00。节假日营业时间请在预约时确认。
+일요일부터 목요일은 11:00–21:20, 금요일과 토요일은 11:00–22:00에 운영합니다. 브레이크타임은 매일 15:00–17:00입니다. 라스트오더는 일–목 20:20, 금·토 21:00이며, 공휴일 영업시간은 예약 시 확인해 주세요.|We open 11:00–21:20 Sunday–Thursday and 11:00–22:00 Friday–Saturday, with a daily break from 15:00 to 17:00. Last orders are at 20:20 Sunday–Thursday and 21:00 Friday–Saturday. Please confirm holiday hours when booking.|日曜〜木曜は11:00〜21:20、金曜・土曜は11:00〜22:00です。休憩時間は毎日15:00〜17:00です。ラストオーダーは日曜〜木曜20:20、金曜・土曜21:00です。祝日の営業時間はご予約時にご確認ください。|周日至周四营业时间为11:00–21:20，周五、周六为11:00–22:00，每天15:00–17:00休息。最后点单时间为周日至周四20:20、周五周六21:00。节假日营业时间请在预约时确认。
 잠실에서 만나는|In Jamsil,|蚕室で味わう|在蚕室品味
 솥밥과 생선구이,|pot rice & grilled fish,|釜飯と焼き魚、|锅饭与烤鱼，
 도미·전복솥밥 각 29,000원|Sea bream or abalone pot rice · KRW 29,000 each|鯛・あわび釜飯 各29,000ウォン|鲷鱼或鲍鱼锅饭 各29,000韩元
@@ -217,7 +217,7 @@ KT송파타워|KT Songpa Tower|KT松坡タワー|KT松坡大厦
 도꼭지의 소식을 카카오톡으로 만나보세요.|Get DOKKOKJI news on KakaoTalk.|DOKKOKJIのお知らせをカカオトークで。|通过KakaoTalk接收DOKKOKJI的消息。
 기존·신규 친구 모두 5% 할인 혜택과 매장 소식을 확인하세요.|Existing and new channel friends can find the 5% discount and restaurant news.|既存・新規の友だちの皆様は、5%割引特典と店舗のお知らせをご確認ください。|现有及新加入的频道好友均可查看5%优惠和餐厅消息。
 도꼭지 잠실점에서 만나요|Visit DOKKOKJI Jamsil|DOKKOKJI蚕室店でお待ちしています|欢迎光临DOKKOKJI蚕室店
-현재 방문 및 예약은 도꼭지 잠실점(공식 매장명: 도꼭지 KT송파타워점)에서 가능합니다. 서울 송파구 잠실로 209, KT송파타워 2층에서 만나요. 마포점(서울 마포구 백범로10길 30)은 영업을 종료했습니다.|Visits and reservations are currently available at DOKKOKJI Jamsil (official listing: DOKKOKJI KT Songpa Tower), on the second floor of KT Songpa Tower, 209 Jamsil-ro, Songpa-gu, Seoul. The Mapo location at 30 Baekbeom-ro 10-gil, Mapo-gu, Seoul has closed.|現在、ご来店・ご予約はDOKKOKJI蚕室店（正式店舗名：DOKKOKJI KT松坡タワー店）で承ります。所在地はソウル市松坡区蚕室路209、KT松坡タワー2階です。ソウル市麻浦区白凡路10キル30の麻浦店は閉店しました。|目前可到访及预约的是DOKKOKJI蚕室店（官方店名：DOKKOKJI KT松坡塔店），地址为首尔市松坡区蚕室路209号KT松坡大厦2楼。位于首尔市麻浦区白凡路10街30号的麻浦店已停止营业。
+도꼭지는 KT송파타워점 한 곳만 운영합니다. 서울 송파구 잠실로 209, KT송파타워 2층에서 만나요.|Visits and reservations are currently available at DOKKOKJI Jamsil (official listing: DOKKOKJI KT Songpa Tower), on the second floor of KT Songpa Tower, 209 Jamsil-ro, Songpa-gu, Seoul.|現在、ご来店・ご予約はDOKKOKJI蚕室店（正式店舗名：DOKKOKJI KT松坡タワー店）で承ります。所在地はソウル市松坡区蚕室路209、KT松坡タワー2階です。|目前可到访及预约的是DOKKOKJI蚕室店（官方店名：DOKKOKJI KT松坡塔店），地址为首尔市松坡区蚕室路209号KT松坡大厦2楼。
 현재 운영 매장은 어디인가요?|Which location is currently open?|現在営業している店舗はどこですか？|目前营业的是哪家门店？
 잠실점 위치와 지도 보기|View the Jamsil location and map|蚕室店の所在地と地図を見る|查看蚕室店位置与地图
 가족 모임을 준비하시나요?|Planning a family gathering?|ご家族のお集まりを計画中ですか？|正在筹备家庭聚会吗？
@@ -364,7 +364,7 @@ const spanish = {
   "브레이크타임": "Pausa del servicio",
   "매일 15:00–17:00": "Todos los días, 15:00–17:00",
   "라스트오더": "Último pedido",
-  "일–목 20:40 / 금·토 21:00": "Dom–jue 20:40 / vie–sáb 21:00",
+  "일–목 20:20 / 금·토 21:00": "Dom–jue 20:20 / vie–sáb 21:00",
   "설날·추석 전날과 당일 휴무": "Cerrado el día del Año Nuevo lunar coreano y de Chuseok, y la víspera de ambos.",
   "공휴일 영업시간은 예약 시 확인해 주세요.": "Confirmen el horario de los días festivos al reservar.",
   "KT송파타워": "KT Songpa Tower",
@@ -393,7 +393,7 @@ const spanish = {
   "도꼭지는 서울 송파구 잠실로 209, KT송파타워 2층에 있습니다. KT송파타워 주차장을 이용하시면 주차 2시간을 무료로 제공합니다.": "Estamos en la segunda planta de KT Songpa Tower, 209 Jamsil-ro, Songpa-gu, Seúl. El aparcamiento de KT Songpa Tower ofrece 2 horas gratuitas.",
   "위치와 지도 보기": "Ver ubicación y mapa",
   "영업시간과 브레이크타임은 언제인가요?": "¿Cuál es el horario y la pausa del servicio?",
-  "일요일부터 목요일은 11:00–21:20, 금요일과 토요일은 11:00–22:00에 운영합니다. 브레이크타임은 매일 15:00–17:00입니다. 라스트오더는 일–목 20:40, 금·토 21:00이며, 공휴일 영업시간은 예약 시 확인해 주세요.": "Abrimos de domingo a jueves de 11:00 a 21:20, y viernes y sábado de 11:00 a 22:00. La pausa diaria es de 15:00 a 17:00. El último pedido es a las 20:40 de domingo a jueves y a las 21:00 viernes y sábado. Confirmen el horario de los días festivos al reservar.",
+  "일요일부터 목요일은 11:00–21:20, 금요일과 토요일은 11:00–22:00에 운영합니다. 브레이크타임은 매일 15:00–17:00입니다. 라스트오더는 일–목 20:20, 금·토 21:00이며, 공휴일 영업시간은 예약 시 확인해 주세요.": "Abrimos de domingo a jueves de 11:00 a 21:20, y viernes y sábado de 11:00 a 22:00. La pausa diaria es de 15:00 a 17:00. El último pedido es a las 20:20 de domingo a jueves y a las 21:00 viernes y sábado. Confirmen el horario de los días festivos al reservar.",
   "잠실에서 만나는": "En Jamsil,",
   "도미·전복솥밥 각 29,000원": "Arroz con dorada o abulón · 29.000 KRW cada uno",
   "2–12인 룸 · 주차 2시간 무료": "Salas para 2–12 personas · 2 horas de aparcamiento gratuito",
@@ -446,7 +446,7 @@ const spanish = {
   "식사 시간": "Horario de comidas",
   "일–목 11:00–21:20 / 금·토 11:00–22:00": "Dom–jue 11:00–21:20 / vie–sáb 11:00–22:00",
   "브레이크타임 매일 15:00–17:00": "Pausa diaria 15:00–17:00",
-  "라스트오더 일–목 20:40 / 금·토 21:00": "Último pedido: dom–jue 20:40 / vie–sáb 21:00",
+  "라스트오더 일–목 20:20 / 금·토 21:00": "Último pedido: dom–jue 20:20 / vie–sáb 21:00",
   "설날·추석 전날과 당일 휴무입니다. 공휴일 영업시간은 예약 시 확인해 주세요.": "Cerrado el día del Año Nuevo lunar coreano y de Chuseok, y la víspera de ambos. Confirmen el horario de los días festivos al reservar.",
   "가족식사 예약": "Reservas para comidas familiares",
   "날짜와 인원을 정하셨나요?": "¿Ya tienen fecha y número de personas?",
@@ -491,7 +491,7 @@ Object.assign(spanish, {
   "도꼭지의 소식을 카카오톡으로 만나보세요.": "Reciban las noticias de DOKKOKJI en KakaoTalk.",
   "기존·신규 친구 모두 5% 할인 혜택과 매장 소식을 확인하세요.": "Los amigos actuales y nuevos pueden consultar el descuento del 5% y las noticias del restaurante.",
   "도꼭지 잠실점에서 만나요": "Nos vemos en DOKKOKJI Jamsil",
-  "현재 방문 및 예약은 도꼭지 잠실점(공식 매장명: 도꼭지 KT송파타워점)에서 가능합니다. 서울 송파구 잠실로 209, KT송파타워 2층에서 만나요. 마포점(서울 마포구 백범로10길 30)은 영업을 종료했습니다.": "Actualmente pueden visitarnos y reservar en DOKKOKJI Jamsil (nombre oficial: DOKKOKJI KT Songpa Tower), en la segunda planta de KT Songpa Tower, 209 Jamsil-ro, Songpa-gu, Seúl. La sede de Mapo, en 30 Baekbeom-ro 10-gil, Mapo-gu, Seúl, ha cerrado.",
+  "도꼭지는 KT송파타워점 한 곳만 운영합니다. 서울 송파구 잠실로 209, KT송파타워 2층에서 만나요.": "Actualmente pueden visitarnos y reservar en DOKKOKJI Jamsil (nombre oficial: DOKKOKJI KT Songpa Tower), en la segunda planta de KT Songpa Tower, 209 Jamsil-ro, Songpa-gu, Seúl.",
   "현재 운영 매장은 어디인가요?": "¿Qué sede está abierta actualmente?",
   "잠실점 위치와 지도 보기": "Ver la ubicación y el mapa de Jamsil",
   "가족 모임을 준비하시나요?": "¿Preparan una reunión familiar?",
@@ -523,8 +523,8 @@ const attributeRows = [
 ['도꼭지 룸과 홀 둘러보기, 15초 무음 영상','Private rooms and dining area, 15-second silent video','個室と店内・15秒の無音動画','包间与大厅，15秒无声视频']
 ];
 const spanishAria={"도꼭지 처음으로":"Inicio de DOKKOKJI","주요 메뉴":"Navegación principal","모바일 바로가기":"Navegación móvil","메뉴 종류":"Categorías de la carta","도꼭지의 음식 사진":"Platos de DOKKOKJI","금태 굽기와 솥밥, 상차림을 담은 11초 무음 영상":"Pescado a la parrilla y arroz en olla, vídeo de 11 segundos sin sonido","도꼭지 룸과 홀 둘러보기, 15초 무음 영상":"Salas privadas y comedor, vídeo de 15 segundos sin sonido"};
-attributeRows.push(...[["Language / 언어", "Language", "言語", "语言"], ["카카오채널 친구 할인", "KakaoTalk channel friend discount", "カカオトークチャンネル友だち割引", "KakaoTalk频道好友优惠"], ["도꼭지 카카오채널", "DOKKOKJI KakaoTalk channel", "DOKKOKJIカカオトークチャンネル", "DOKKOKJI的KakaoTalk频道"], ["잠실점 방문 및 마포점 영업 종료 안내", "Jamsil visits and Mapo closure information", "蚕室店のご案内・麻浦店閉店のお知らせ", "蚕室店到访及麻浦店停业说明"]]);
-Object.assign(spanishAria,{"Language / 언어": "Idioma", "카카오채널 친구 할인": "Descuento para amigos del canal de KakaoTalk", "도꼭지 카카오채널": "Canal de KakaoTalk de DOKKOKJI", "잠실점 방문 및 마포점 영업 종료 안내": "Visitas a Jamsil y cierre de Mapo"});
+attributeRows.push(...[["Language / 언어", "Language", "言語", "语言"], ["카카오채널 친구 할인", "KakaoTalk channel friend discount", "カカオトークチャンネル友だち割引", "KakaoTalk频道好友优惠"], ["도꼭지 카카오채널", "DOKKOKJI KakaoTalk channel", "DOKKOKJIカカオトークチャンネル", "DOKKOKJI的KakaoTalk频道"], ["잠실점 방문 안내", "Jamsil visitor information", "蚕室店のご案内", "蚕室店到访指南"]]);
+Object.assign(spanishAria,{"Language / 언어": "Idioma", "카카오채널 친구 할인": "Descuento para amigos del canal de KakaoTalk", "도꼭지 카카오채널": "Canal de KakaoTalk de DOKKOKJI", "잠실점 방문 안내": "Información para visitar Jamsil"});
 const attrMap=new Map(attributeRows.map(r=>[r[0],[...r,spanishAria[r[0]]]]));
 const attributes=[...document.querySelectorAll('[aria-label]')].filter(el=>attrMap.has(el.getAttribute('aria-label'))).map(el=>({el,key:el.getAttribute('aria-label')}));
 const imageLabels=[

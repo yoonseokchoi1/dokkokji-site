@@ -3,7 +3,8 @@
   'use strict';
   const ID='G-5VKB8G4B0R', KEY='dokkokji-analytics-choice-v1';
   const live=['dokkokji.com','www.dokkokji.com'].includes(location.hostname);
-  const qa=new URLSearchParams(location.search).get('measurement_test')==='1';
+  const query=new URLSearchParams(location.search);
+  const qa=query.get('measurement_test')==='1';
   const language=()=>document.documentElement.lang.split('-')[0];
   const copy={
     ko:['방문 경로와 예약·카카오채널 버튼 이용 분석에 Google Analytics 쿠키를 사용해도 될까요? 거절해도 예약할 수 있습니다.','허용','거절','분석 쿠키 설정','개인정보·분석 안내'],
@@ -20,6 +21,8 @@
     const h=host(ref);
     if(/(^|\.)chatgpt\.com$/.test(h)||h==='chat.openai.com')return 'chatgpt';
     if(h==='gemini.google.com')return 'gemini';
+    if(h==='claude.ai')return 'claude';
+    if(h==='perplexity.ai'||h==='www.perplexity.ai')return 'perplexity';
     if(/(^|\.)naver\.com$/.test(h))return /(^|\.)search\.naver\.com$/.test(h)?'naver_search':/(^|\.)(place|map)\.naver\.com$/.test(h)?'naver_place':'naver_other';
     if(/(^|\.)google\.(com|co\.kr|co\.jp|fr|es|de|co\.uk)$/.test(h))return 'google';
     return !h||['dokkokji.com','www.dokkokji.com'].includes(h)?'direct_unknown':'other';
@@ -27,21 +30,51 @@
   let source=classify(document.referrer);
   let sourceRef=host(document.referrer);
   // Only recognize known public source labels; never forward arbitrary query data.
-  const taggedSource=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
+  const taggedSource=(query.get('utm_source')||'').toLowerCase();
   if(['chatgpt.com','chatgpt'].includes(taggedSource))source='chatgpt';
   if(['gemini.google.com','gemini'].includes(taggedSource))source='gemini';
   if(/^community_[a-f0-9]{12}$/.test(taggedSource))source=taggedSource;
-  try{const previous=JSON.parse(storage.get('dokkokji-source-v1'));if(source==='direct_unknown'&&previous&&Date.now()-previous.at<30*60e3){source=previous.source;sourceRef=previous.ref}}
+  const campaignName='sotbap_7days';
+  const approvedMedia=new Map([['google_business_profile','organic'],['kakao','social']]);
+  const approvedDays=new Set(['20261122','20261123','20261124','20261125','20261126','20261127','20261128']);
+  const campaignTags=['utm_source','utm_medium','utm_campaign','utm_content'].map(key=>query.getAll(key));
+  const [[linkSource],[linkMedium],[linkCampaign],[linkDay]]=campaignTags;
+  let campaignDay;
+  if(campaignTags.every(values=>values.length===1)&&
+     approvedMedia.get(linkSource)===linkMedium&&linkCampaign===campaignName&&approvedDays.has(linkDay)){
+    source=linkSource;
+    campaignDay=linkDay;
+  }
+  try{
+    const previous=JSON.parse(storage.get('dokkokji-source-v1'));
+    if(source==='direct_unknown'&&previous&&Date.now()-previous.at<30*60e3){
+      source=previous.source;
+      sourceRef=previous.ref;
+      campaignDay=previous.campaignDay;
+    }
+  }
   catch{}
   let active=false,started=false;
   window.dataLayer=window.dataLayer||[];
   function gtag(){window.dataLayer.push(arguments)}
-  const campaign=()=>/^community_[a-f0-9]{12}$/.test(source)?{campaign_source:source,campaign_medium:'community',campaign_name:'dinner_community'}:['chatgpt','gemini'].includes(source)?{campaign_source:source==='chatgpt'?'chatgpt.com':'gemini.google.com',campaign_medium:'referral'}:{};
+  function campaign(){
+    const medium=approvedMedia.get(source);
+    if(medium&&approvedDays.has(campaignDay)){
+      return {campaign_source:source,campaign_medium:medium,campaign_name:campaignName,campaign_content:campaignDay};
+    }
+    if(/^community_[a-f0-9]{12}$/.test(source)){
+      return {campaign_source:source,campaign_medium:'community',campaign_name:'dinner_community'};
+    }
+    if(source==='chatgpt'||source==='gemini'){
+      return {campaign_source:source==='chatgpt'?'chatgpt.com':'gemini.google.com',campaign_medium:'referral'};
+    }
+    return {};
+  }
   function event(name,params={}){if(!active)return;gtag('event',name,{send_to:ID,acquisition_source:source,site_language:language(),page_location:location.origin+location.pathname,page_referrer:sourceRef?'https://'+sourceRef+'/':'',page_title:document.title,...campaign(),...(qa?{debug_mode:true,traffic_type:'internal'}:{}),...params})}
   function start(){
     if(!live||active)return;
     active=true;window['ga-disable-'+ID]=false;
-    storage.set('dokkokji-source-v1',JSON.stringify({source,ref:sourceRef,at:Date.now()}));
+    storage.set('dokkokji-source-v1',JSON.stringify({source,ref:sourceRef,campaignDay,at:Date.now()}));
     if(!started){
       started=true;
       gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
@@ -86,9 +119,9 @@
       return;
     }
     const bookingArea=link.closest('.booking-actions, #booking, #reservation');
-    const destination=u.protocol==='tel:'?'phone':bookingArea&&(u.hostname==='m.place.naver.com'&&u.pathname.endsWith('/booking')||u.hostname==='booking.naver.com')?'naver':bookingArea&&/(^|\.)catchtable\.co\.kr$/.test(u.hostname)?'catchtable':null;
+    const destination=u.protocol==='tel:'?'phone':u.protocol==='https:'&&((u.hostname==='m.place.naver.com'&&u.pathname==='/restaurant/1516910163/booking')||(u.hostname==='m.booking.naver.com'&&u.pathname==='/booking/6/bizes/1095747/items/5703662'))?'naver':u.protocol==='https:'&&u.hostname==='app.catchtable.co.kr'&&u.pathname==='/ct/shop/dokkokji_songpatower'?'catchtable':null;
     if(!destination)return;
-    const detail={destination,placement:link.closest('section')?.id||'footer'};
+    const detail={destination,placement:link.closest('.news-dock')?'mobile_bar':link.closest('.hero-actions')?'hero':link.closest('section')?.id||'footer'};
     window.dispatchEvent(new CustomEvent('dokkokji:reservation-intent',{detail}));
     event(destination==='phone'?'phone_click':'booking_click',detail);
   });
