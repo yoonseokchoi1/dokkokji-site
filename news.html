@@ -16,17 +16,41 @@
       "name": "매장 소식 | 도꼭지 KT송파타워점",
       "description": "도꼭지 KT송파타워점의 계절 메뉴와 식사, 예약 소식을 전합니다.",
       "inLanguage": "ko",
-      "isPartOf": { "@id": "https://dokkokji.com/#website" },
-      "about": { "@id": "https://dokkokji.com/#restaurant" }
+      "isPartOf": {
+        "@id": "https://dokkokji.com/#website"
+      },
+      "about": {
+        "@id": "https://dokkokji.com/#restaurant"
+      }
     },
     {
       "@type": "Restaurant",
-      "description": "도꼭지는 마포구 서강대 앞에서 서울 송파구 잠실로 이전했습니다. 옛 마포점(서강대점)은 폐업했으며, 현재는 도꼭지 KT송파타워점 한 곳만 운영합니다. 현재 매장 전화번호는 02-422-0431입니다.",
       "@id": "https://dokkokji.com/#restaurant",
       "name": "도꼭지 KT송파타워점",
-      "alternateName": ["도꼭지", "도꼭지 잠실점", "DOKKOKJI"],
+      "alternateName": [
+        "도꼭지",
+        "도꼭지 잠실점",
+        "DOKKOKJI"
+      ],
       "url": "https://dokkokji.com/",
-      "telephone": "+82-2-422-0431",
+      "image": [
+        "https://dokkokji.com/assets/hero-optimized.jpg",
+        "https://dokkokji.com/assets/rice-domi-optimized.jpg",
+        "https://dokkokji.com/assets/room-connected-optimized.jpg"
+      ],
+      "description": "잠실 KT송파타워 2층(소피텔 앰배서더 서울 건물)의 솥밥·생선구이 한식당. 도미·전복·금태 솥밥과 생선구이, 계절솥밥을 내고, 홀과 분리된 룸 3개(2–12인)와 건물 지하 3·4층 2시간 무료 주차를 운영한다.",
+      "disambiguatingDescription": "옛 마포구 서강대점은 폐업했으며 현재는 도꼭지 KT송파타워점 한 곳만 운영한다. 현재 매장 전화번호는 02-422-0431이다.",
+      "servesCuisine": [
+        "한식",
+        "솥밥",
+        "생선구이"
+      ],
+      "priceRange": "₩₩",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.5138825,
+        "longitude": 127.1064002
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "잠실로 209 KT송파타워 2층",
@@ -39,7 +63,72 @@
         "https://place.map.kakao.com/1709637542",
         "https://maps.google.com/?cid=3508903296394066974"
       ],
-      "sameAs": ["https://maps.google.com/?cid=3508903296394066974", "https://www.instagram.com/dokkokji/", "https://m.place.naver.com/restaurant/1516910163/home", "https://app.catchtable.co.kr/ct/shop/dokkokji_songpatower", "https://place.map.kakao.com/1709637542", "https://pf.kakao.com/_xhxnsNG", "https://www.diningcode.com/profile.php?rid=ONbzTQxpgVd1"]
+      "acceptsReservations": true,
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "17:00",
+          "closes": "21:20"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "17:00",
+          "closes": "22:00"
+        }
+      ],
+      "telephone": "+82-2-422-0431",
+      "sameAs": [
+        "https://maps.google.com/?cid=3508903296394066974",
+        "https://m.place.naver.com/restaurant/1516910163/home",
+        "https://app.catchtable.co.kr/ct/shop/dokkokji_songpatower",
+        "https://place.map.kakao.com/1709637542",
+        "https://pf.kakao.com/_xhxnsNG",
+        "https://www.instagram.com/dokkokji/",
+        "https://www.diningcode.com/profile.php?rid=ONbzTQxpgVd1",
+        "https://www.siksinhot.com/P/1308491",
+        "https://polle.com/place/4hCwiJ/%EB%8F%84%EA%BC%AD%EC%A7%80"
+      ],
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://app.catchtable.co.kr/ct/shop/dokkokji_songpatower",
+          "inLanguage": "ko",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "FoodEstablishmentReservation",
+          "name": "도꼭지 룸·홀 예약"
+        }
+      }
     },
     {
       "@type": "Blog",
@@ -47,8 +136,14 @@
       "url": "https://dokkokji.com/news",
       "name": "도꼭지 매장 소식",
       "inLanguage": "ko",
-      "publisher": { "@id": "https://dokkokji.com/#restaurant" },
-      "blogPost": [{ "@id": "https://dokkokji.com/news-winter-dinner#post" }]
+      "publisher": {
+        "@id": "https://dokkokji.com/#restaurant"
+      },
+      "blogPost": [
+        {
+          "@id": "https://dokkokji.com/news-winter-dinner#post"
+        }
+      ]
     },
     {
       "@type": "BlogPosting",
@@ -59,14 +154,24 @@
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "inLanguage": "ko",
-      "author": { "@type": "Organization", "name": "도꼭지", "url": "https://dokkokji.com/" },
-      "publisher": { "@id": "https://dokkokji.com/#restaurant" },
-      "about": { "@id": "https://dokkokji.com/#restaurant" },
-      "mainEntityOfPage": { "@id": "https://dokkokji.com/news#webpage" }
+      "author": {
+        "@type": "Organization",
+        "name": "도꼭지",
+        "url": "https://dokkokji.com/"
+      },
+      "publisher": {
+        "@id": "https://dokkokji.com/#restaurant"
+      },
+      "about": {
+        "@id": "https://dokkokji.com/#restaurant"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://dokkokji.com/news#webpage"
+      }
     }
   ]
 }
-</script>
+  </script>
 </head>
 <body class="news-page has-news-dock"><a class="skip" href="#main">본문 바로가기</a>
 <header class="header"><a class="wordmark" href="/">도꼭지<span>DOKKOKJI</span></a><nav aria-label="주요 메뉴"><a href="/news">소식</a><a href="/#menu">메뉴</a><a href="/#visit">오시는 길</a></nav></header>

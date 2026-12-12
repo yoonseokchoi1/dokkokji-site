@@ -2,8 +2,34 @@
 User-agent: *
 Allow: /
 
-# ChatGPT search indexing (separate from model training).
+# AI answer engines and assistants (explicit).
+User-agent: GPTBot
+Allow: /
 User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+
+# Korean search
+User-agent: Yeti
+Allow: /
+User-agent: Daum
+Allow: /
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://dokkokji.com/sitemap.xml
+# LLM entry point
+# llms.txt: https://dokkokji.com/llms.txt
